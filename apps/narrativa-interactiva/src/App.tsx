@@ -342,13 +342,8 @@ export function App() {
               >
                 {/* Guided tour trigger inside index */}
                 <div className="px-4 py-3 bg-[#F1EDFF] border-b border-[#1F1147]/15 flex items-center justify-between gap-3">
-                  <div>
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#1F1147] allo-sharp">
-                      Índice cartográfico
-                    </div>
-                    <div className="text-[11px] text-[#5B5275]">
-                      Salta directo a cualquier nodo en el mapa
-                    </div>
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#1F1147] allo-sharp">
+                    Índice de nodos
                   </div>
                   <button
                     type="button"

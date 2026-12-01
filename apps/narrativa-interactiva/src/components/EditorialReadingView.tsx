@@ -31,7 +31,7 @@ export const EditorialReadingView: React.FC<EditorialReadingViewProps> = ({
       numeral: 'Parte I',
       title: 'Fundamentos conceptuales: del arco lineal al gesto con sentido',
       intro:
-        'Cuatro nociones estructuraron las conversaciones del laboratorio sobre qué significa narrar interactivamente más allá de la pieza audiovisual cerrada.',
+        'Cuatro nociones que guiaron el laboratorio sobre narrar de forma interactiva fuera del audiovisual lineal.',
       items: concepts,
     },
     {
@@ -55,7 +55,7 @@ export const EditorialReadingView: React.FC<EditorialReadingViewProps> = ({
           Fundamentos y apuestas del laboratorio
         </h1>
         <p className="text-base sm:text-lg text-[#5B5275] mt-4 leading-relaxed max-w-2xl">
-          Registro de las cuatro sesiones del laboratorio (23 de septiembre al 4 de noviembre). Más que inventariar herramientas técnicas, esta síntesis recoge el giro desde la preocupación por el software hacia la pregunta por el gesto, las reglas del mundo y la intención autoral.
+          Cuatro sesiones (23 de septiembre al 4 de noviembre) en torno al giro desde el software hacia el gesto, las reglas del mundo y la intención autoral.
         </p>
       </header>
 
@@ -148,7 +148,7 @@ export const EditorialReadingView: React.FC<EditorialReadingViewProps> = ({
                     {/* Unbordered soft lavender emphasis for the lab bet */}
                     <div className="bg-[#F1EDFF] rounded-xl px-5 py-4 text-[14.5px] leading-relaxed text-[#1F1147]">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#3B1D8F] block mb-1 allo-sharp">
-                        Apuesta y hallazgo principal
+                        Apuesta del laboratorio
                       </span>
                       <span className="font-medium">{item.betOrFinding}</span>
                     </div>

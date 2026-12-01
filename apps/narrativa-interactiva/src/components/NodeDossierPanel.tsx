@@ -128,7 +128,7 @@ export const NodeDossierPanel: React.FC<NodeDossierPanelProps> = ({
           {/* TIER 2: Lab Finding / Bet (Focal Accent without heavy box border) */}
           <div className="bg-[#F1EDFF] rounded-2xl px-5 py-4 space-y-1.5">
             <div className="text-[11px] font-bold uppercase tracking-wider text-[#3B1D8F] allo-sharp">
-              Hallazgo y apuesta del laboratorio
+              Apuesta del laboratorio
             </div>
             <p className="text-[15px] leading-relaxed font-semibold text-[#1F1147]">
               {node.betOrFinding}
@@ -159,7 +159,7 @@ export const NodeDossierPanel: React.FC<NodeDossierPanelProps> = ({
           {node.keyTakeaways.length > 0 && (
             <div className="pt-2 border-t border-[#1F1147]/12">
               <h3 className="text-[11px] font-bold uppercase tracking-wider text-[#5B5275] mb-3 allo-sharp">
-                Ideas y matices registrados
+                Notas
               </h3>
               <ul className="space-y-2.5 text-sm text-[#1F1147]/80 leading-relaxed">
                 {node.keyTakeaways.map((point, idx) => (
@@ -200,7 +200,7 @@ export const NodeDossierPanel: React.FC<NodeDossierPanelProps> = ({
           {(outgoing.length > 0 || incoming.length > 0) && (
             <div className="pt-5 border-t border-[#1F1147]/15 space-y-3">
               <h3 className="text-[11px] font-bold uppercase tracking-wider text-[#5B5275] allo-sharp">
-                Continuar explorando por relación
+                Conexiones
               </h3>
               <div className="divide-y divide-[#1F1147]/10">
                 {incoming.map(({ edge, source }) => (

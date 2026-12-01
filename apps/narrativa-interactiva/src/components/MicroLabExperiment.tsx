@@ -29,10 +29,10 @@ const GestureScrollRainExperiment: React.FC = () => {
 
   const atmosphereLabel =
     intensity < 25
-      ? 'Calle despejada · espera latente'
+      ? 'Calle despejada'
       : intensity < 65
         ? 'Llovizna creciente · la ciudad cambia de tono'
-        : 'Aguacero pleno · el gesto altera todo el entorno';
+        : 'Aguacero · el gesto domina la escena';
 
   const drops = Array.from({ length: Math.round(intensity / 4) }, (_, idx) => {
     const left = ((idx * 37) % 94) + 3;
@@ -326,7 +326,7 @@ const SubtractionMechanicsExperiment: React.FC = () => {
       ) : (
         <div className="mt-3 space-y-2.5">
           <p className="text-xs text-[#5B5275]">
-            Convergencia sugerida en el laboratorio: asignar identidad narrativa a dos gestos opuestos del mismo mouse.
+            Dos gestos opuestos del mouse para representar a los dos personajes.
           </p>
           <div className="grid grid-cols-2 gap-2">
             <button

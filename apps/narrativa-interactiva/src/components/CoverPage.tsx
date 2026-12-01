@@ -66,9 +66,8 @@ export const CoverPage: React.FC<CoverPageProps> = ({ onEnter }) => {
               </div>
 
               <p className="max-w-[46ch] pt-2 text-base sm:text-lg leading-relaxed text-[#1F1147]">
-                Bitácora de una asesoría a seis trabajos de grado: cuatro sesiones para destrabar
-                proyectos de narrativa interactiva. Aquí quedan las ideas que salieron, cómo se
-                conectan y qué cambió en cada proyecto.
+                Bitácora de cuatro sesiones de asesoría para destrabar seis trabajos de grado: las
+                ideas que salieron, cómo se conectan y qué cambió en cada proyecto.
               </p>
             </div>
 

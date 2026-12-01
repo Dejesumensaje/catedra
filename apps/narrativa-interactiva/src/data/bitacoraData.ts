@@ -105,19 +105,19 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Fundamento',
     sessions: ['sep23', 'oct07', 'nov04'],
     sessionSpan: '23 Sep – 04 Nov',
-    subtitle: 'Núcleo vertebral del laboratorio',
+    subtitle: 'Qué hace el cuerpo y qué significa',
     x: 620,
     y: 415,
     summary: [
-      'A lo largo de las cuatro sesiones, la pregunta técnica ("qué motor usar o cómo programar") fue desplazada por una pregunta fundacional: ¿qué gesto concreto le pedimos al cuerpo o a la mano del participante y cómo logramos que ese gesto signifique algo dentro de la obra?',
+      'En las cuatro sesiones, la pregunta por las herramientas ("qué motor usar o cómo programar") cedió lugar a otra: qué gesto le pedimos al cuerpo o a la mano de quien participa y cómo ese gesto produce sentido.',
       'Un clic, sostener dos dedos frente a la cámara, cruzar una cortina o hacer scroll valen por la coherencia entre la acción física, la respuesta del sistema y la metáfora que construyen.',
     ],
     betOrFinding:
-      'Volver a lo básico para desbloquear proyectos complejos: antes de diseñar pantallas o sensores, definir cuál es la acción mínima del participante y qué transformación desencadena.',
+      'Antes de diseñar pantallas o sensores, definir la acción mínima del participante y qué cambia cuando la hace.',
     keyTakeaways: [
-      'Un gesto sencillo (un clic rítmico, el silencio del cuerpo, sostener la mirada) adquiere densidad narrativa cuando está atado a reglas claras.',
-      'El soporte —web, VR, instalación física o Kinect— delimita un repertorio distinto de gestos disponibles.',
-      'En los demos de laboratorio, subvertir gestos cotidianos (como usar el scroll para regular la lluvia) demostró cómo la mecánica ya es relato.',
+      'Un gesto mínimo (un clic rítmico, el silencio del cuerpo, sostener la mirada) sostiene un relato cuando responde a reglas claras.',
+      'Cada soporte —web, VR, instalación física o Kinect— habilita un repertorio distinto de gestos.',
+      'Subvertir un gesto cotidiano (como usar el scroll para regular la lluvia) mostró que la mecánica ya cuenta algo.',
     ],
     quotes: [
       {
@@ -146,14 +146,14 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 355,
     y: 315,
     summary: [
-      'Una obra interactiva funciona como un mundo con lógica propia. Cuando el participante entiende sus reglas internas —qué responde a qué y con qué consecuencias—, entra en diálogo con el sentido de la pieza.',
-      'Apoyado en el diseño especulativo (Speculative Everything) y en la noción de la interfaz como dramaturgia temporal (Computers as Theatre), el laboratorio insistió en imaginar mundos alternos para hacer visibles tensiones del mundo real.',
+      'Una obra interactiva funciona como un mundo con lógica propia. Cuando quien participa entiende qué responde a qué y con qué consecuencias, empieza a leer la intención de la pieza.',
+      'A partir de Speculative Everything y Computers as Theatre, el laboratorio trabajó la interfaz como escena temporal: imaginar mundos alternos para hacer visibles tensiones del mundo real.',
     ],
     betOrFinding:
-      'Pensar las reglas no como restricciones burocráticas o límites técnicos, sino como la gramática que hace legible la intención autoral.',
+      'Tratar las reglas como la gramática que hace legible la intención autoral.',
     keyTakeaways: [
-      'Estado inicial, acciones posibles y efectos visibles componen la arquitectura mínima de un mundo interactivo.',
-      'El diseño especulativo permite escapar de la literalidad para crear escenarios donde se ensayan otras formas de cohabitar o percibir.',
+      'Estado inicial, acciones posibles y efectos visibles bastan para definir un mundo interactivo.',
+      'El diseño especulativo saca el proyecto de la literalidad y permite ensayar otras formas de cohabitar o percibir.',
       'En el documento de principios del proyecto de la flora nativa, las reglas definen la ética de la relación entre humanos y no humanos.',
     ],
     quotes: [
@@ -177,14 +177,14 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 455,
     y: 575,
     summary: [
-      'Al analizar el cortometraje The Blue Umbrella (Pixar) en la primera sesión, quedó en evidencia la brecha entre narrar en cine y diseñar una experiencia interactiva. En lo audiovisual tradicional, el autor controla el plano, la duración y el clímax de un arco cerrado.',
-      'En lo interactivo, la historia se articula a partir de una pregunta abierta: ¿qué hace la persona participante, qué respuesta le devuelve el sistema y qué sentido construye a partir de esa fricción?',
+      'Al analizar The Blue Umbrella (Pixar) en la primera sesión, apareció la diferencia entre cine y experiencia interactiva: en el audiovisual lineal, el autor controla el plano, la duración y el clímax.',
+      'En lo interactivo, el relato depende de tres términos: qué hace quien participa, qué devuelve el sistema y qué interpreta la persona.',
     ],
     betOrFinding:
-      'Desplazar el centro de gravedad desde el guion lineal ("qué pasa primero y qué después") hacia la coreografía entre acción, respuesta e interpretación.',
+      'Pasar del guion lineal ("qué pasa primero y qué después") a diseñar la relación entre acción, respuesta e interpretación.',
     keyTakeaways: [
       'Un mismo referente audiovisual (The Blue Umbrella) genera experiencias web opuestas según el punto de partida interactivo: saltar entre puntos de vista, graduar la lluvia con el scroll o revelar personalidades ocultas.',
-      'La incertidumbre sobre cómo actuará quien participa exige pensar en condiciones de exploración y no en un único camino rígido.',
+      'Como no se controla cómo actuará quien participa, conviene diseñar condiciones de exploración en vez de un recorrido único.',
     ],
     quotes: [
       {
@@ -207,15 +207,15 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 775,
     y: 540,
     summary: [
-      '¿Por qué hacer una obra interactiva en lugar de un documental, un pódcast o un video? La respuesta del laboratorio se organizó en tres niveles de agencia que no son excluyentes, pero ayudan a calibrar cuánto poder de transformación se le entrega al participante.',
-      'Van desde recorrer capas informativas ya dispuestas (revelar), pasan por encarnar físicamente una metáfora (experimentar) y llegan a convertirse en un actor que altera el sistema y produce sentido propio (construir significado).',
+      'Para responder por qué hacer una obra interactiva en lugar de un documental, un pódcast o un video, el laboratorio usó tres niveles de agencia. No son excluyentes y sirven para decidir cuánto poder de transformación tiene quien participa.',
+      'Van de recorrer capas ya dispuestas (revelar), a vivir en el cuerpo una metáfora (experimentar), hasta alterar el sistema y producir sentido propio (construir significado).',
     ],
     betOrFinding:
-      'Definir conscientemente el rol del participante (espectador de un performance, explorador de mundo abierto o co-creador) evita que la interactividad sea decorativa.',
+      'Definir el rol del participante (espectador de un performance, explorador o co-creador) evita que la interactividad sea decorativa.',
     keyTakeaways: [
       'Nivel 1 · Revelar: el clic o desplazamiento destapa capas ocultas de una historia existente.',
       'Nivel 2 · Experimentar: la mecánica traduce una condición corporal o emocional (como el peso del duelo o la desorientación lumínica).',
-      'Nivel 3 · Construir significado: alta agencia y evocación abierta, donde la acción del usuario transforma el entorno y siembra preguntas.',
+      'Nivel 3 · Construir significado: la acción del usuario transforma el entorno y deja la interpretación abierta.',
     ],
     quotes: [
       {
@@ -237,18 +237,18 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Apuesta',
     sessions: ['oct07', 'oct21', 'nov04'],
     sessionSpan: '07 Oct – 04 Nov',
-    subtitle: 'Traducir la experiencia en metáfora perceptual',
+    subtitle: 'Cambiar la simulación literal por metáfora',
     x: 790,
     y: 235,
     summary: [
-      'Varios proyectos partieron de investigaciones rigurosas —frecuencias de ecolocalización de murciélagos, visión ultravioleta de abejas, cartografía urbana— y enfrentaron la trampa de querer reproducir el fenómeno al pie de la letra.',
-      'La apuesta metodológica del laboratorio fue defender la licencia autoral del diseñador: no se trata de simular biológicamente un sensor animal ni de poner barras de vida de videojuego clásico, sino de construir metáforas sensibles que hagan comprensible e incómoda esa experiencia para un cuerpo humano.',
+      'Varios proyectos partieron de investigación científica o territorial —ecolocalización de murciélagos, visión ultravioleta de abejas, cartografía urbana— y al principio intentaron reproducir el fenómeno al pie de la letra.',
+      'En el laboratorio se apostó por la licencia autoral: en lugar de simular un sensor animal o poner barras de energía de videojuego, construir metáforas que un cuerpo humano pueda entender y sentir incómodas.',
     ],
     betOrFinding:
-      'Abandonar la literalidad técnica (ecos de colores literales o barras de energía superpuestas) en favor de metáforas perceptuales como la visión granulosa, el cono de nitidez o el sonido filtrado.',
+      'Cambiar indicadores literales (ecos de colores o barras de energía) por recursos perceptuales: visión granulosa, cono de nitidez o sonido filtrado.',
     keyTakeaways: [
-      'Un chillido real o un tráfico literal pueden resultar simplemente estridentes; explorar librerías sonoras y mezclas expresivas vuelve tolerable la incomodidad sin quitarle fuerza.',
-      'La abstracción visual (como un mapa orográfico en lugar de un mapa político literal de Ibagué) universaliza la lectura sin perder el arraigo territorial.',
+      'Un chillido real o el tráfico crudo pueden resultar solo estridentes; mezclar el sonido hace tolerable la incomodidad sin perder tensión.',
+      'Un mapa orográfico en lugar del mapa político de Ibagué permite que cualquiera lea el territorio.',
     ],
     quotes: [
       {
@@ -273,18 +273,18 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Apuesta',
     sessions: ['oct07', 'nov04'],
     sessionSpan: '07 Oct – 04 Nov',
-    subtitle: 'Depurar la dispersión hasta la mecánica esencial',
+    subtitle: 'Quitar capas hasta probar la mecánica mínima',
     x: 975,
     y: 420,
     summary: [
-      'En etapas iniciales, los proyectos transmedia o de investigación-creación tienden a acumular formatos, personajes, subtramas y sensores. El laboratorio identificó ese punto de divergencia como fértil, pero peligroso si paraliza el prototipado.',
-      'La respuesta fue el diseño por sustracción: quitar capas hasta quedarse con una sola relación nuclear que sostenga la obra, probar cómo se siente esa mecánica mínima y, solo entonces, volver a expandir.',
+      'Al principio, los proyectos transmedia suelen acumular formatos, personajes, subtramas y sensores. Esa divergencia sirve para explorar, pero paraliza el prototipado.',
+      'La salida fue diseñar por sustracción: quitar capas hasta quedarse con una sola regla, probar cómo se siente y solo después volver a expandir.',
     ],
     betOrFinding:
-      'Una sola regla expresiva bien calibrada vale más que diez interacciones medias, cuando cada gesto tiene peso narrativo.',
+      'Una regla bien calibrada vale más que diez interacciones a medias.',
     keyTakeaways: [
-      'En el proyecto de la entidad espejo, todo un universo transmedia podía condensarse inicialmente en una oposición clara de controles (clic sostenido vs. toques rápidos o clic izquierdo vs. derecho).',
-      'En el cierre, la apuesta de Alborada demostró que una sola acción preventiva basta para detonar una reflexión ética.',
+      'En el proyecto de la entidad espejo, un universo transmedia completo se condensó en dos gestos opuestos del mouse (clic sostenido frente a toques rápidos, o clic izquierdo frente a derecho).',
+      'En el cierre, Alborada mostró que una sola acción preventiva basta para plantear un problema ético.',
     ],
     quotes: [
       {
@@ -304,18 +304,18 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Apuesta',
     sessions: ['oct21', 'nov04'],
     sessionSpan: '21 Oct – 04 Nov',
-    subtitle: 'El reto Sísifo: pensar juntos libera la creatividad',
+    subtitle: 'El reto Sísifo: asesorar a otro destraba las ideas',
     x: 235,
     y: 675,
     summary: [
-      'En la tercera sesión, el docente invirtió la dinámica habitual: presentó un proyecto inconcluso inspirado en el mito de Sísifo —una mecánica frenética e imposible de ganar en solitario— y pidió a los estudiantes que lo asesoraran para transformarlo en una experiencia cooperativa.',
-      'El ejercicio reveló un hallazgo pedagógico clave: al asesorar el proyecto de otro, desaparece el bloqueo de la responsabilidad individual y la presión académica. De inmediato emergieron ideas de coordinación rítmica (moáis de Rapa Nui), equilibrio compartido (Trash Day), aliento colectivo y vuelo de cometa.',
+      'En la tercera sesión, el docente invirtió los roles: presentó un proyecto inconcluso inspirado en el mito de Sísifo —una mecánica frenética e imposible de ganar en solitario— y pidió a los estudiantes que lo asesoraran para transformarlo en una experiencia cooperativa.',
+      'Al asesorar el proyecto de otro desaparece el peso de la responsabilidad individual. En minutos salieron propuestas de coordinación rítmica (moáis de Rapa Nui), equilibrio compartido (Trash Day), aliento colectivo y vuelo de cometa.',
     ],
     betOrFinding:
-      'Convertir el laboratorio en un espacio de inteligencia colectiva horizontal donde el docente también prototipa, expone sus bloqueos y recibe retroalimentación real.',
+      'Abrir el laboratorio a la co-asesoría: el docente también prototipa, muestra sus bloqueos y recibe críticas del grupo.',
     keyTakeaways: [
-      'La co-asesoría demostró que todos tienen repertorios y sensibilidades valiosas para desbloquear proyectos ajenos.',
-      'De las ideas de los estudiantes nació directamente el prototipo La Cometa Compartida presentado en el cierre.',
+      'Asesorar a otros destraba repertorios que no aparecen frente al proyecto propio.',
+      'De las ideas de los estudiantes nació el prototipo La Cometa Compartida presentado en el cierre.',
       'La colaboración dejó de ser solo tema del ejercicio para convertirse en método de trabajo del grupo.',
     ],
     quotes: [
@@ -335,18 +335,18 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Apuesta',
     sessions: ['oct21'],
     sessionSpan: '21 Oct',
-    subtitle: 'Desmitificar la "caja negra" técnica y disfrutar el crear',
+    subtitle: 'Perderle el miedo a la caja negra técnica',
     x: 185,
     y: 470,
     summary: [
-      'Frente a la ansiedad técnica —sentir que TouchDesigner, Unreal, Arduino o los shaders son barreras insalvables— el laboratorio propuso mirar la tecnología como creación humana al servicio de la expresión.',
-      'Inspirado en la idea de las "máquinas inútiles" (como Blendie, la licuadora de Kelly Dobson que se enciende cuando alguien imita con la voz el sonido de su motor), se reivindicó el valor de crear artefactos sin utilidad productiva, capaces de cuestionar nuestra relación automática con las herramientas y recordar el privilegio de experimentar en la universidad.',
+      'Frente a la ansiedad que generan TouchDesigner, Unreal, Arduino o los shaders, el laboratorio trató la tecnología como un material expresivo y no como una barrera.',
+      'A partir de las "máquinas inútiles" —como Blendie, la licuadora de Kelly Dobson que gira cuando alguien imita con la voz su motor—, se defendió crear artefactos sin utilidad práctica para cuestionar la relación automática con las herramientas.',
     ],
     betOrFinding:
-      'Perderle el miedo a la complejidad técnica: con herramientas simples y código accesible hoy es posible enfocarse en lo verdaderamente difícil: decidir qué experiencia vale la pena construir.',
+      'Con herramientas simples y código accesible, el problema deja de ser técnico: lo difícil es decidir qué experiencia vale la pena construir.',
     keyTakeaways: [
-      'Desacralizar la herramienta: un recurso visual simple de Arduino (perillas, sensores de luz, LEDs) basta para pensar respuestas corporales.',
-      'Reivindicar el disfrute del proceso y la duda frente a la angustia por la calificación.',
+      'Una guía básica de componentes Arduino (perillas, sensores de luz, LEDs) basta para pensar respuestas corporales.',
+      'Priorizar la experimentación y la duda sobre la calificación.',
       'La intención autoral manda sobre la espectacularidad tecnológica ("no hay que descrestar").',
     ],
     quotes: [
@@ -370,14 +370,14 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 865,
     y: 705,
     summary: [
-      'A lo largo de las asesorías surgieron dudas imposibles de resolver en abstracto sobre el papel: ¿funciona el contraste entre ironía y reconstrucción? ¿Es tolerable el sonido estridente mezclado? ¿Se percibe el paso de un umbral?',
-      'El laboratorio apostó por validar estas preguntas mediante experimentos rápidos: mezclas de audio descargadas en minutos, storyboards, flujos tipo "Mago de Oz" (simular la respuesta del sistema manualmente) y edición crítica para saber qué piezas sobran.',
+      'Algunas dudas no se resuelven en papel: si funciona el contraste entre ironía y reconstrucción, si un sonido estridente resulta tolerable o si se percibe el cruce de un umbral.',
+      'Para comprobarlo se usaron pruebas rápidas: mezclas de audio hechas en minutos, storyboards, pruebas "Mago de Oz" (simular el sistema a mano) y cortes de edición.',
     ],
     betOrFinding:
-      'No esperar a tener el montaje completo o el viaje resuelto para probar una hipótesis sensible: prototipar rápido permite descartar a tiempo lo que se siente forzado.',
+      'Probar hipótesis antes de tener el montaje completo o el viaje resuelto permite descartar a tiempo lo que se siente forzado.',
     keyTakeaways: [
       'Así como en el montaje audiovisual, en narrativa interactiva también se edita: una idea que funciona en papel puede sobrar en la experiencia.',
-      'Preparar planes B viables (ej. recrear paisajes sonoros en fincas cercanas si falla un desplazamiento) protege la autenticidad del proceso.',
+      'Tener un plan B viable (como grabar paisajes sonoros en una finca cercana si se cae un viaje) evita que el proyecto se detenga.',
       'Aceptar el error y los fallos técnicos en vivo ("sin drama no hay proyecto") como parte natural del trabajo interactivo.',
     ],
     quotes: [
@@ -403,15 +403,15 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 1035,
     y: 135,
     summary: [
-      'El proyecto investiga cómo el ruido vehicular del Valle de Aburrá interfiere en la ecolocalización de una especie específica de murciélago insectívoro. La apuesta emocional busca un equilibrio deliberado entre el asombro del vuelo y la incomodidad de la desorientación.',
-      'Durante el laboratorio, el proyecto dio un salto decisivo: abandonó la representación literal de los ecos como ondas de colores para pasar a una visión granulosa producida por el ruido del tráfico, contrarrestada por un cono de nitidez al emitir el chillido para cazar polillas.',
+      'El proyecto investiga cómo el ruido vehicular del Valle de Aburrá interfiere en la ecolocalización de un murciélago insectívoro. Busca equilibrar el asombro del vuelo con la incomodidad de la desorientación.',
+      'En el laboratorio dejó atrás los ecos como ondas de colores y pasó a una visión granulosa causada por el tráfico, que se despeja en un cono de nitidez cuando el murciélago emite el chillido para cazar polillas.',
     ],
     betOrFinding:
-      'Traducir la fatiga energética del murciélago —obligado a emitir chillidos de mayor frecuencia y amplitud— en pérdida de nitidez perceptual sin caer en barras de juego convencionales.',
+      'Traducir el gasto energético del murciélago —que debe chillar con mayor frecuencia y amplitud— en pérdida de nitidez visual, sin usar barras de energía.',
     keyTakeaways: [
-      'Giro clave: de shaders de ecos coloridos → visión granulosa + cono de nitidez direccional en VR (quad mesh para doble cámara).',
+      'Giro: de shaders de ecos coloridos a visión granulosa con cono de nitidez en VR (quad mesh para doble cámara).',
       'Tensión en diseño sonoro: cómo hacer perceptible el choque entre biosonar y tráfico sin agredir auditivamente.',
-      'Realidad material del prototipado: manejo del mareo en VR (meta de 3–5 min de recorrido) y limitaciones de hardware.',
+      'Restricciones técnicas: controlar el mareo en VR (recorrido de 3 a 5 minutos) y resolver el hardware de pruebas.',
     ],
     quotes: [
       {
@@ -435,11 +435,11 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 255,
     y: 130,
     summary: [
-      'El proyecto parte de una inquietud por la apropiación del espacio público urbano a través de la flora nativa que sobrevive entre el concreto de las aceras y los parques de Medellín, evitando desplazar la experiencia hacia bosques lejanos.',
-      'La búsqueda evolucionó desde mecánicas iniciales (proyección tipo "raspa y gana", emparejar hojas recogidas del suelo o cerrar con un abrazo al árbol) hacia una postura ética exigente: redactar principios donde la planta tenga agencia y la interacción no sea nociva (cuestionando incluso cómo el pisoteo repetido al abrazar compacta las raíces).',
+      'El proyecto trabaja con la flora nativa que sobrevive entre el concreto de aceras y parques de Medellín, en lugar de trasladar la experiencia a un bosque.',
+      'Pasó de mecánicas iniciales (proyección tipo "raspa y gana", emparejar hojas del suelo o abrazar el árbol) a fijar principios éticos: que la planta tenga agencia y no sufra daño. Incluso cuestionó el abrazo repetido, porque el pisoteo compacta las raíces.',
     ],
     betOrFinding:
-      'Diseñar desde la observación etnográfica (recorridos con guías culturales en la UdeA, Arví y Jardín Botánico) y elegir un espécimen concreto —el árbol pata de vaca— como punto de anclaje.',
+      'Diseñar a partir de recorridos con guías en la UdeA, Arví y el Jardín Botánico, y concentrarse en una especie concreta: el árbol pata de vaca.',
     keyTakeaways: [
       'Principio rector: horizontalidad y codependencia humano-planta sin instrumentalizar el ser vivo.',
       'Pregunta abierta: cómo hacer que la acción individual junto al árbol transforme la percepción colectiva en el espacio.',
@@ -468,10 +468,10 @@ export const CONCEPT_NODES: ConceptNode[] = [
     y: 165,
     summary: [
       'El proyecto trasladó una investigación previa sobre abejas nativas del Valle de Aburrá a una instalación espacial en cuatro paredes, centrada en la hostilidad de la arquitectura urbana (ventanales, rejillas, luz artificial nocturna) y la percepción ultravioleta.',
-      'Aunque al principio no estaba claro qué acción pedirle al visitante usando sensores de movimiento, el punto de inflexión llegó al identificar el gesto arquitectónico del "umbral": cruzar una cortina morada/ultravioleta que hace evidente la transición corporal de humano a abeja.',
+      'Al principio no estaba claro qué acción pedirle al visitante con sensores de movimiento. El giro fue definir un umbral físico: cruzar una cortina morada/ultravioleta para marcar el paso de humano a abeja.',
     ],
     betOrFinding:
-      'Mantener la interacción minimalista pero sensorialmente inequívoca: el tránsito por el umbral dispara el cambio de mundo y desorienta mediante luz titilante.',
+      'Mantener una interacción mínima y clara: cruzar el umbral cambia el entorno y desorienta con luz titilante.',
     keyTakeaways: [
       'El umbral físico funciona como regla clara de entrada a otra realidad perceptual.',
       'De la duda técnica (Kinect vs. TouchDesigner) hacia soluciones pragmáticas (webcam con MediaPipe o sensores de proximidad sencillos).',
@@ -499,15 +499,15 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 1215,
     y: 295,
     summary: [
-      'El proyecto parte de la transformación acelerada y la gentrificación de Ibagué. Pasó por recorridos en Google Street View y collages hasta redactar un guion museográfico que traduce el concepto en una experiencia espacial y táctil.',
-      'La propuesta combina un mapa en el piso con luz que muta de fría/uniforme a cálida/variada y sonido envolvente que pasa de la construcción a la vida cotidiana, activado mediante un objeto físico que cada visitante manipula dejando una huella distinta.',
+      'El proyecto parte de la transformación acelerada y la gentrificación de Ibagué. Pasó por recorridos en Google Street View y collages hasta llegar a un guion museográfico para una instalación espacial y táctil.',
+      'Combina un mapa en el piso —con luz que pasa de fría y uniforme a cálida y variada— y sonido envolvente que va de la obra en construcción a la vida cotidiana. Un objeto físico permite que cada visitante modifique el espacio y deje una huella distinta.',
     ],
     betOrFinding:
-      'Convertir un dispositivo técnico simple (como un apuntador) en un artefacto metafórico coherente con el relato y abrir el mapa literal hacia un relieve orográfico legible para cualquier visitante.',
+      'Convertir un dispositivo simple (como un apuntador) en un objeto coherente con el relato y reemplazar el mapa político por un relieve orográfico legible para cualquiera.',
     keyTakeaways: [
       'Separación de canales: la luz territorial en el piso y el sonido cotidiano envolvente operan desde fuentes distintas.',
-      'Variable colaborativa: la interacción cambia según cómo actúa cada persona, acumulando huellas únicas en la atmósfera.',
-      'Desafío en curso: diseñar la metáfora física del objeto táctil para que el gesto se entienda sin instrucciones largas.',
+      'Variable colaborativa: cada persona altera la atmósfera de forma distinta y las huellas se acumulan.',
+      'Pendiente: diseñar el objeto táctil para que su uso se entienda sin instrucciones largas.',
     ],
     quotes: [
       {
@@ -532,14 +532,14 @@ export const CONCEPT_NODES: ConceptNode[] = [
     y: 745,
     summary: [
       'A partir de entrevistas familiares sobre el desplazamiento de los años 70 en el sur de Córdoba, el proyecto construye una instalación sonora performática con Kinect donde la posición del cuerpo en el espacio delimitado activa el antes rural y el choque de la irrupción militar.',
-      'El debate más profundo del proyecto giró en torno al cierre: frente a la sugerencia externa de terminar en "resiliencia" o en "ironía", el laboratorio cuestionó la idea de resiliencia como "volver a como estábamos" y propuso pensar en la reconstrucción personal y cotidiana.',
+      'El debate central fue el cierre: frente a la sugerencia externa de terminar en "resiliencia" o en "ironía", se cuestionó la resiliencia entendida como "volver a como estábamos" y se propuso pensar en la reconstrucción cotidiana.',
     ],
     betOrFinding:
-      'Priorizar la autenticidad expresiva y el gesto performático del cuerpo por encima de cerrar perfectamente un ciclo de software; usar la edición experimental para decidir si la ironía o la reconstrucción pertenecen a la pieza.',
+      'Priorizar el gesto performático del cuerpo sobre el software; probar con edición si la ironía o la reconstrucción pertenecen a la pieza.',
     keyTakeaways: [
       'Tres tiempos posibles: cotidianidad rural previa → gesto/choque de ruptura → vida transformada después (el café de la mañana, reconstruir la cinta en el piso).',
       'Debate ético sobre el uso de voz en off familiar o actores de voz frente a la fuerza del gesto corporal silencioso.',
-      'Gestión de contingencias: si el viaje a Córdoba se retrasa, recrear el registro en una finca antioqueña como Plan B sin perder la memoria audiovisual.',
+      'Plan B: si el viaje a Córdoba se retrasa, grabar el paisaje sonoro en una finca de Antioquia.',
     ],
     quotes: [
       {
@@ -563,11 +563,11 @@ export const CONCEPT_NODES: ConceptNode[] = [
     x: 1210,
     y: 540,
     summary: [
-      'El proyecto llegó como un universo transmedia complejo en un tablero de Miro. Gira en torno a Mateo, un joven artista vigilado que es reemplazado por su versión idealizada ("la entidad espejo"), y explora la autoexigencia y el síndrome del impostor entre cortometraje, videojuego web y cierre sonoro.',
-      'Ante la multiplicidad de formatos y mecánicas (arrastrar, teclado, clics, cámara), el laboratorio trabajó la convergencia: usar el mouse en web como traducción directa de la pugna psicológica entre los dos personajes.',
+      'El proyecto llegó como un universo transmedia en un tablero de Miro. Gira en torno a Mateo, un joven artista vigilado que es reemplazado por su versión idealizada ("la entidad espejo"), y explora la autoexigencia y el síndrome del impostor entre cortometraje, videojuego web y cierre sonoro.',
+      'Ante la acumulación de formatos y controles (arrastrar, teclado, clics, cámara), se redujo la mecánica al mouse en web para representar la pugna entre los dos personajes.',
     ],
     betOrFinding:
-      'Asignar identidades narrativas a micro-acciones del mouse: por ejemplo, clic sostenido frente a toques rápidos, o scroll ascendente frente a descendente, para encarnar la dualidad.',
+      'Asignar cada personaje a un gesto del mouse: clic sostenido frente a toques rápidos, o scroll hacia arriba frente a hacia abajo.',
     keyTakeaways: [
       'Pasar de un mapa narrativo expansivo (divergencia) a una regla jugable mínima en 2D/web (convergencia).',
       'La identidad del personaje se expresa en cómo se siente controlar el puntero, no solo en los diálogos.',
@@ -590,19 +590,19 @@ export const CONCEPT_NODES: ConceptNode[] = [
     categoryLabel: 'Prototipos',
     sessions: ['oct21', 'nov04'],
     sessionSpan: '21 Oct – 04 Nov',
-    subtitle: 'Síntesis práctica de colaboración, ritmo y sentido',
+    subtitle: 'Dos prototipos sobre ritmo, colaboración y cuidado',
     x: 495,
     y: 780,
     summary: [
-      'En la sesión de cierre, el docente presentó dos prototipos minimalistas que condensaron las apuestas del laboratorio. El primero, La Cometa Compartida, nació directamente de las ideas estudiantiles sobre Sísifo: sostener con ritmo una cometa hasta lograr que quede suspendida en un cielo colectivo.',
-      'El segundo, Alborada, utilizó una estética arcade sencilla para proteger del estallido de pólvora a un gatito dormido: un gesto elemental con reglas claras para suscitar reflexión sobre nuestro impacto en otras especies.',
+      'En el cierre, el docente presentó dos prototipos. La Cometa Compartida nació de las ideas del grupo sobre Sísifo: sostener con ritmo una cometa hasta que queda suspendida en un cielo colectivo.',
+      'Alborada usó una estética arcade para proteger del estallido de pólvora a un gato dormido: un gesto simple para hablar del impacto humano en otras especies.',
     ],
     betOrFinding:
-      'Demostrar con código en vivo —incluidos errores reales en pantalla— que una narrativa interactiva funciona por la coherencia entre gesto, regla y mundo compartido.',
+      'Probar con código en vivo —incluidos errores reales en pantalla— que la pieza se sostiene por la coherencia entre gesto y regla.',
     keyTakeaways: [
-      'La Cometa materializó la colaboración y la permanencia: el cielo acumula las cometas de quienes lograron sostenerlas antes.',
-      'Alborada probó que lo lúdico ("vieja escuela") puede albergar una postura ética crítica sin ser sermón.',
-      'El error en vivo funcionó como recordatorio honesto de cierre: iterar y fallar hace parte del oficio.',
+      'En La Cometa, el cielo acumula las cometas que otros lograron sostener antes.',
+      'Alborada mostró que una mecánica arcade puede plantear una postura ética sin sermón.',
+      'El fallo en vivo dejó una idea clara: iterar y equivocarse hace parte del oficio.',
     ],
     quotes: [
       {
@@ -664,7 +664,7 @@ export const SESSIONS: SessionRecord[] = [
     centralQuestion:
       '¿Qué queremos hacer perceptible y qué diferencia a una experiencia interactiva de una obra audiovisual lineal?',
     synthesis:
-      'La apertura puso sobre la mesa la intención autoral de cada proyecto antes de entrar en detalles de software. Frente al arco dramático tradicional del cortometraje The Blue Umbrella, se formuló el paso hacia una narrativa basada en la acción del usuario, la respuesta del sistema y la interpretación resultante, clasificando la agencia en tres niveles: revelar, experimentar y construir significado.',
+      'La apertura se concentró en la intención autoral de cada proyecto antes de hablar de software. A partir de The Blue Umbrella, se contrastó el arco dramático lineal con una narrativa basada en acción del usuario, respuesta del sistema e interpretación, y se clasificó la agencia en tres niveles: revelar, experimentar y construir significado.',
     demosAndReferences: [
       {
         name: 'The Blue Umbrella (Pixar)',
@@ -679,7 +679,7 @@ export const SESSIONS: SessionRecord[] = [
       {
         name: 'Escala del Sistema Solar con scroll',
         detail:
-          'Cómo asociar la unidad de desplazamiento del scroll con la distancia espacial vuelve tangible la inmensidad.',
+          'Asociar la unidad del scroll con la distancia espacial para hacer perceptible la escala.',
       },
     ],
     featuredNodeIds: ['n3', 'n4', 'n1'],
@@ -692,7 +692,7 @@ export const SESSIONS: SessionRecord[] = [
     centralQuestion:
       '¿Cómo un gesto cotidiano o incómodo del cuerpo construye reglas de mundo y comunica sentido?',
     synthesis:
-      'El docente presentó tres prototipos web breves para demostrar el poder expresivo de gestos simples: controlar lluvia con el scroll, hacer reverdecer un paisaje sosteniendo una pinza de dedos frente a la webcam (MediaPipe) y saltar entre perspectivas urbanas (gatito, charco, semáforo). Con el proyecto de la entidad espejo se introdujo el diseño por sustracción, y con el del cuerpo sonoro se abrió el debate entre resiliencia y reconstrucción.',
+      'El docente presentó tres prototipos web con gestos mínimos: regular lluvia con el scroll, hacer reverdecer un paisaje sosteniendo una pinza de dedos frente a la webcam (MediaPipe) y saltar entre perspectivas urbanas (gatito, charco, semáforo). Con la entidad espejo se trabajó el diseño por sustracción, y con el cuerpo sonoro se discutió la diferencia entre resiliencia y reconstrucción.',
     demosAndReferences: [
       {
         name: 'Demo · Scroll como lluvia',
@@ -732,7 +732,7 @@ export const SESSIONS: SessionRecord[] = [
     centralQuestion:
       '¿Cómo pasar de un esfuerzo solitario imposible a una mecánica cooperativa y cómo perderle el miedo a la técnica?',
     synthesis:
-      'Se invirtió la relación de asesoría: los estudiantes propusieron salidas cooperativas al mito de Sísifo (empujar una piedra con clics imposibles), y asesorar a otros destrabó la creatividad propia. La sesión cerró con una defensa humanista de la "tecnología inútil" —crear artefactos sin fin utilitario para recuperar agencia frente a la caja negra técnica— y una muestra simple de componentes Arduino.',
+      'Se invirtieron los roles: los estudiantes propusieron salidas cooperativas al mito de Sísifo (empujar una piedra con clics imposibles), y asesorar un proyecto ajeno destrabó ideas propias. La sesión cerró con una conversación sobre la "tecnología inútil" —artefactos sin fin práctico para recuperar agencia frente a la técnica— y una muestra de componentes Arduino.',
     demosAndReferences: [
       {
         name: "Let's Play: Ancient Greek Punishment (Pippin Barr, 2011)",
@@ -770,7 +770,7 @@ export const SESSIONS: SessionRecord[] = [
     centralQuestion:
       '¿Cómo se materializa en prototipos reales la relación entre gesto, regla y experiencia?',
     synthesis:
-      'En el cierre del espacio grupal, el docente compartió dos prototipos funcionales —La Cometa (resultado directo de la co-asesoría anterior) y Alborada— demostrando incluso con un fallo técnico en vivo que iterar con gestos simples es el corazón del oficio. En el balance de cierre se revisaron cuatro procesos: la visión granulosa en VR del murciélago, el guion museográfico del territorio, el trabajo de campo con la flora nativa y la instalación sobre las abejas.',
+      'En el cierre, el docente mostró dos prototipos —La Cometa (nacido de la co-asesoría anterior) y Alborada— y un fallo técnico en vivo sirvió para mostrar la iteración real del oficio. Luego se revisaron cuatro avances: la visión granulosa en VR del murciélago, el guion museográfico del territorio, el trabajo de campo con la flora nativa y la instalación sobre abejas.',
     demosAndReferences: [
       {
         name: 'La Cometa Compartida (en desarrollo)',
@@ -795,11 +795,11 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     medium: 'Realidad Virtual (Unreal / SteamVR) · Diseño sonoro',
     nodeId: 'n10',
     centralBet:
-      'Hacer sentir la interferencia del ruido vehicular del Valle de Aburrá y el sobrecosto energético que sufre el murciélago al cazar, equilibrando asombro e incomodidad.',
+      'Hacer sentir cómo el ruido vehicular del Valle de Aburrá interfiere en la caza del murciélago y aumenta su gasto energético, entre el asombro del vuelo y la incomodidad.',
     evolution:
-      'Inició definiendo la especie específica y el hábitat en el Valle de Aburrá, exploró mecánicas de caza de polillas y gasto de energía y construyó un primer prototipo con cajas grises y shaders.',
+      'Definió la especie y su hábitat en el Valle de Aburrá, probó mecánicas de caza de polillas y gasto de energía, y armó un primer prototipo con cajas grises y shaders.',
     keyShift:
-      'Abandonó los ecos de colores literales (y la idea de una barra de energía convencional) para diseñar una visión granulosa inducida por el tráfico frente a un cono de nitidez activado por el chillido.',
+      'Dejó atrás los ecos de colores y la barra de energía para diseñar una visión granulosa causada por el tráfico, frente a un cono de nitidez activado por el chillido.',
     openTension:
       'Calibrar el diseño sonoro sin agredir al oyente, resolver el quad mesh estereoscópico en VR, evitar el mareo en recorridos de 3–5 minutos y asegurar el hardware para las pruebas.',
     relatedConcepts: ['n5', 'n1', 'n4'],
@@ -810,11 +810,11 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     medium: 'Instalación urbana / Proyección no invasiva · Trabajo de campo',
     nodeId: 'n11',
     centralBet:
-      'Visibilizar los árboles nativos de las aceras y espacios cotidianos de la ciudad (sin irse al bosque lejano) bajo una relación horizontal donde la planta tenga agencia y no sufra daño.',
+      'Poner atención en los árboles nativos de aceras y parques cotidianos —sin trasladar la obra a un bosque— desde una relación horizontal en la que la planta tenga agencia y no sufra daño.',
     evolution:
       'Pasó de propuestas de interacción directa (raspa y gana proyectado, clasificar hojas caídas, abrazar el árbol) a redactar un documento guía de principios éticos y realizar recorridos culturales con guías (UdeA, Arví, Jardín Botánico).',
     keyShift:
-      'Cuestionar incluso gestos aparentemente amorosos como el abrazo repetido (que deteriora raíces) y focalizar la exploración en un espécimen concreto —el árbol pata de vaca— observando primero cómo lo habita la gente.',
+      'Cuestionó gestos aparentemente benignos como el abrazo repetido (que compacta las raíces) y se concentró en una especie —el árbol pata de vaca— para observar primero cómo se relaciona la gente con él.',
     openTension:
       'Traducir el manifiesto ético en un gesto no invasivo pero claro y resolver si la interacción individual frente al árbol transforma el entorno percibido por otros espectadores.',
     relatedConcepts: ['n2', 'n4', 'n1'],
@@ -829,7 +829,7 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     evolution:
       'Comenzó con recorridos en Google Street View y collages para superar un bloqueo metodológico inicial, hasta redactar un guion museográfico con mapa en el piso y fuentes separadas de luz y sonido.',
     keyShift:
-      'Introducir una variable colaborativa para que cada visitante deje una huella propia en la atmósfera y abrir el mapa literal de Ibagué hacia un posible relieve orográfico comprensible para cualquiera.',
+      'Sumó una variable colaborativa para que cada visitante deje su propia huella en la atmósfera y propuso pasar del mapa político de Ibagué a un relieve orográfico legible para cualquiera.',
     openTension:
       'Definir el artefacto físico táctil (como transformar un apuntador en una "varita" o instrumento de dibujo territorial) para que el gesto sea intuitivo dentro del mundo propuesto.',
     relatedConcepts: ['n1', 'n5', 'n9'],
@@ -842,11 +842,11 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     centralBet:
       'Narrar a través del paisaje sonoro rural y la colocación del cuerpo en cuadrantes simbólicos el antes, el choque de la irrupción militar (años 70) y el después de una familia desplazada.',
     evolution:
-      'Partiendo de una investigación familiar previa y un prototipo sonoro, centró la instalación en el acto performativo propio antes de abrirla a otros usuarios, depurando el movimiento hacia la postura corporal en ejes.',
+      'A partir de una investigación familiar previa y un prototipo sonoro, centró la instalación en su propio performance antes de abrirla a otros, y redujo el movimiento a la postura del cuerpo en ejes.',
     keyShift:
-      'Debate crítico sobre el cierre: frente a la dicotomía entre terminar en ironía o en "resiliencia", el laboratorio replanteó la resiliencia no como retorno al pasado sino como reconstrucción cotidiana y personal.',
+      'El cierre pasó de la disyuntiva entre ironía o "resiliencia" a pensar la reconstrucción cotidiana después del desplazamiento.',
     openTension:
-      'Evaluar éticamente el uso de voces familiares o actores frente a la fuerza de un gesto performativo silencioso y ejecutar el viaje de registro sonoro a Córdoba (o su Plan B en una finca cercana en Antioquia).',
+      'Decidir entre voces familiares, actores o un performance silencioso, y hacer el registro sonoro en Córdoba (o en una finca cercana en Antioquia como plan B).',
     relatedConcepts: ['n9', 'n4', 'n3'],
   },
   {
@@ -857,11 +857,11 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     centralBet:
       'Hacer experimentar en el cuerpo la desorientación que provocan los ventanales, las rejillas y la luz artificial nocturna en una abeja nativa del Valle de Aburrá.',
     evolution:
-      'Migró de la realidad virtual a una instalación espacial de proyecciones en cuatro paredes con paleta ultravioleta/violeta, enfrentando la duda de qué acción pedir al visitante.',
+      'Migró de realidad virtual a una instalación de proyecciones en cuatro paredes con paleta ultravioleta, donde apareció la duda de qué acción pedirle al visitante.',
     keyShift:
-      'Identificar el "umbral" físico (una cortina morada/UV en la entrada) como el dispositivo que marca inequívocamente el paso del cuerpo humano al mundo perceptual de la abeja.',
+      'Definió un umbral físico —una cortina morada/UV en la entrada— para marcar el paso del cuerpo humano al punto de vista de la abeja.',
     openTension:
-      'Simplificar la captura sensorial (evaluando webcam con MediaPipe o sensores básicos en lugar de Kinect) y bocetar en storyboard el contraste exacto antes y después de cruzar el umbral.',
+      'Simplificar la captura (webcam con MediaPipe o sensores básicos en lugar de Kinect) y dibujar en storyboard el contraste antes y después del umbral.',
     relatedConcepts: ['n1', 'n5', 'n2'],
   },
   {
@@ -874,9 +874,9 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     evolution:
       'Desarrolló un universo narrativo extenso en Miro con sinopsis detallada, bifurcaciones, juego de persecución en perspectiva compartida y contenido educativo de cierre.',
     keyShift:
-      'Aplicar el diseño por sustracción: condensar la lucha psicológica entre Mateo y la entidad en reglas elementales del mouse (clic izquierdo vs. derecho, o clic sostenido vs. toques rápidos).',
+      'Aplicó el diseño por sustracción para condensar la pugna entre Mateo y la entidad en reglas simples del mouse (clic izquierdo frente a derecho, o clic sostenido frente a toques rápidos).',
     openTension:
-      'Converger desde la amplitud transmedia hacia un prototipo web acotado que permita sentir la dualidad sin abrumar al jugador.',
+      'Reducir el proyecto transmedia a un prototipo web acotado que haga sentir la dualidad.',
     relatedConcepts: ['n6', 'n3', 'n1'],
   },
   {
@@ -886,11 +886,11 @@ export const STUDENT_PROJECTS: StudentProject[] = [
     medium: 'Experiencias web interactivas (Prototipos de demostración)',
     nodeId: 'n16',
     centralBet:
-      'Demostrar en la práctica que un gesto elemental (clic rítmico o clic preventivo) basta para crear mundos sobre colaboración, permanencia y cuidado multiespecie.',
+      'Probar con código que un gesto elemental (clic rítmico o clic preventivo) basta para hablar de colaboración, permanencia y cuidado hacia otras especies.',
     evolution:
       'La Cometa surgió en 15 días directamente de la sesión de co-asesoría sobre Sísifo; Alborada nació como ejercicio paralelo de estética retro frente al impacto de la pólvora en animales.',
     keyShift:
-      'Mostrar un prototipo con un fallo real en vivo en el cielo compartido sirvió para validar que el valor del laboratorio reside en la coherencia de las reglas.',
+      'Mostrar el prototipo con un fallo real en vivo confirmó que lo que sostiene una pieza es la coherencia de sus reglas.',
     openTension:
       'Corregir el error de flotación en La Cometa y recoger una última ronda de evaluación con el grupo.',
     relatedConcepts: ['n7', 'n1', 'n8'],

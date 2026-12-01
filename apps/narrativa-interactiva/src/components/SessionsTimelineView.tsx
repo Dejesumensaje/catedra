@@ -21,11 +21,8 @@ export const SessionsTimelineView: React.FC<SessionsTimelineViewProps> = ({
           Cronología · Septiembre a noviembre · 2026
         </div>
         <h1 className="allo-display text-3xl sm:text-5xl font-black text-[#1F1147] mt-3 leading-[1.05]">
-          Recorrido por las cuatro sesiones del laboratorio
+          Cuatro sesiones
         </h1>
-        <p className="text-base text-[#5B5275] mt-4 leading-relaxed max-w-2xl">
-          La bitácora va de la definición de intención autoral en el arranque, por demos gestuales, diseño especulativo y una inversión de roles centrada en Sísifo, hasta la puesta en juego de prototipos reales en el cierre.
-        </p>
       </header>
 
       {/* Open Chronological Ledger (divided by hairlines, no enclosing cards) */}
@@ -67,7 +64,7 @@ export const SessionsTimelineView: React.FC<SessionsTimelineViewProps> = ({
 
               <div>
                 <h3 className="text-[11px] font-bold uppercase tracking-wider text-[#5B5275] pb-2 border-b border-[#1F1147]/15 allo-sharp">
-                  Demos, referentes y provocaciones compartidas
+                  Demos y referentes
                 </h3>
                 <dl className="divide-y divide-[#1F1147]/10">
                   {session.demosAndReferences.map((ref, idx) => (

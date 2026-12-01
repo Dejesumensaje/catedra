@@ -34,10 +34,10 @@ export const ProjectsArchiveView: React.FC<ProjectsArchiveViewProps> = ({
           Seis procesos estudiantiles · dos prototipos del docente
         </div>
         <h1 className="allo-display text-3xl sm:text-5xl font-black text-[#1F1147] mt-3 leading-[1.05]">
-          Cómo encarnaron las ideas en los proyectos
+          Proyectos del laboratorio
         </h1>
         <p className="text-base text-[#5B5275] mt-4 leading-relaxed max-w-2xl">
-          Cada proyecto llegó al laboratorio en un nivel distinto de madurez: desde exploraciones metodológicas iniciales hasta prototipos en realidad virtual, Kinect o instalación espacial. Aquí se registra su apuesta, la deriva en las sesiones, el giro decisivo y las tensiones abiertas hacia el cierre.
+          Llegaron en momentos distintos: desde búsquedas iniciales hasta prototipos en realidad virtual, Kinect o instalación espacial.
         </p>
       </header>
 
@@ -121,7 +121,7 @@ export const ProjectsArchiveView: React.FC<ProjectsArchiveViewProps> = ({
 
                 <div className="bg-[#F1EDFF] rounded-xl px-4 py-3.5">
                   <dt className="text-[11px] font-bold uppercase tracking-wider text-[#3B1D8F] allo-sharp">
-                    Giro o hallazgo clave
+                    Giro
                   </dt>
                   <dd className="text-[#1F1147] mt-1 text-sm font-medium leading-relaxed">
                     {project.keyShift}
