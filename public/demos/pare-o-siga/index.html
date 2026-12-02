@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>PARE O SIGA · dados que se lanzan con la mano</title>
-<meta name="description" content="Juego de dados para jugar con amigos en un mismo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, en el navegador, sin instalar nada.">
+<meta name="description" content="Juego de dados para jugar con amigos en un solo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, directo en el navegador.">
 <link rel="canonical" href="https://catedra.dejesumensaje.com/demos/pare-o-siga/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cátedra · William Montoya">
 <meta property="og:title" content="PARE O SIGA · dados que se lanzan con la mano">
-<meta property="og:description" content="Juego de dados para jugar con amigos en un mismo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, en el navegador, sin instalar nada.">
+<meta property="og:description" content="Juego de dados para jugar con amigos en un solo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, directo en el navegador.">
 <meta property="og:url" content="https://catedra.dejesumensaje.com/demos/pare-o-siga/">
 <meta property="og:image" content="https://catedra.dejesumensaje.com/demos/pare-o-siga/og.png">
 <meta property="og:image:type" content="image/png">
@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@type": "VideoGame",
   "name": "PARE O SIGA",
-  "description": "Juego de dados para jugar con amigos en un mismo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, en el navegador, sin instalar nada.",
+  "description": "Juego de dados para jugar con amigos en un solo dispositivo: tiras con la mano frente a la webcam o con el mouse y decides si paras o sigues antes de que salga un 1. Gratis, directo en el navegador.",
   "url": "https://catedra.dejesumensaje.com/demos/pare-o-siga/",
   "image": "https://catedra.dejesumensaje.com/demos/pare-o-siga/og.png",
   "inLanguage": "es",
@@ -824,7 +824,7 @@ body.fast *{animation-duration:.05s!important;animation-delay:0s!important;trans
     </div>
     <button class="howlink" data-help>¿Cómo se juega?</button>
     <button class="howlink install" id="bInstall" hidden>Instalar la app</button>
-    <p class="iosinstall" id="iosInstall" hidden>Para tenerla como app: abre el menú de <b>Compartir</b> y elige <b>Agregar a inicio</b>. <button class="x" id="bIosX" aria-label="Cerrar">✕</button></p>
+    <p class="iosinstall" id="iosInstall" hidden>Para instalarla: toca <b>Compartir</b> y luego <b>Agregar a inicio</b>. <button class="x" id="bIosX" aria-label="Cerrar">✕</button></p>
   </div>
 </section>
 
@@ -835,9 +835,9 @@ body.fast *{animation-duration:.05s!important;animation-delay:0s!important;trans
     <div class="pl-block">
       <div class="blk-h"><h3>¿Quiénes juegan?</h3><button class="linkb quiet" id="bClearNames">Borrar todos</button></div>
       <div class="pl-cols" id="plCols"><div class="pl-col" id="plCol1"></div><div class="pl-col" id="plCol2"></div></div>
-      <button class="pl-add" id="bAddSlot">+ Añadir jugador</button>
+      <button class="pl-add" id="bAddSlot">+ Otro jugador</button>
       <details class="paste" id="pasteD">
-        <summary>Pegar una lista de nombres</summary>
+        <summary>Pegar lista</summary>
         <textarea id="pasteBox" aria-label="Lista de nombres, uno por línea" placeholder="Un nombre por línea&#10;Ana&#10;Beto&#10;…"></textarea>
         <div class="paste-a"><button class="btn cobalt small" id="bPaste">USAR LISTA</button><button class="linkb" id="bSample">Probar con nombres de ejemplo</button></div>
       </details>
@@ -909,17 +909,17 @@ body.fast *{animation-duration:.05s!important;animation-delay:0s!important;trans
 <div class="ovl" id="help" hidden><div class="box howto">
   <h2>Así se juega</h2>
   <ol class="steps">
-    <li><span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><rect x="4" y="12" width="16" height="16" rx="3.5" transform="rotate(-12 12 20)"/><rect x="20" y="14" width="16" height="16" rx="3.5" transform="rotate(9 28 22)"/></g><g fill="var(--paper)"><circle cx="12" cy="20" r="2"/><circle cx="24.5" cy="18.5" r="1.8"/><circle cx="31.5" cy="25.5" r="1.8"/></g></svg></span><p><b>Tira los dados.</b> Lo que sumes se va acumulando.</p></li>
-    <li><span class="ic"><span class="chip p">PARE</span></span><p>Di <b>PARE</b> y te lo guardas. Si sigues y sale un <b>1</b>, pierdes lo de esa ronda.</p></li>
+    <li><span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><rect x="4" y="12" width="16" height="16" rx="3.5" transform="rotate(-12 12 20)"/><rect x="20" y="14" width="16" height="16" rx="3.5" transform="rotate(9 28 22)"/></g><g fill="var(--paper)"><circle cx="12" cy="20" r="2"/><circle cx="24.5" cy="18.5" r="1.8"/><circle cx="31.5" cy="25.5" r="1.8"/></g></svg></span><p><b>Tira los dados.</b> Lo que saques suma al puntaje que llevas en juego.</p></li>
+    <li><span class="ic"><span class="chip p">PARO</span></span><p>Si <b>paras</b>, acumulas los puntos que llevas. Si sigues y sale un <b>1</b>, pierdes lo de esta ronda.</p></li>
     <li><span class="ic"><svg viewBox="0 0 48 36" aria-hidden="true"><use href="#i-crown"/></svg></span><p><b>Gana quien más tenga al final.</b></p></li>
   </ol>
   <p class="first" id="helpFirst" hidden>El primer tiro es de práctica: no cuenta.</p>
   <details class="more">
     <summary>Más detalles</summary>
     <ul>
-      <li>Lo guardado nunca se pierde. Un 1 solo te quita lo de la ronda en la que vas.</li>
-      <li>La partida puede ser corta (2 rondas), normal (4) o larga (6). La última ronda es la <b>final</b>.</li>
-      <li>En la final, si no vas por delante del líder no puedes parar: tiras hasta superarlo o hasta que salga un 1.</li>
+      <li>Lo guardado no se toca. Un 1 solo borra lo de esta ronda.</li>
+      <li>Partida corta (2 rondas), normal (4) o larga (6). La última es la <b>final</b>.</li>
+      <li>En la ronda final no puedes parar si vas detrás del líder: tiras hasta pasarlo o hasta que salga un 1.</li>
       <li>Si eres el último en tirar y tu total supera al líder, ganas ahí mismo. Empatar no basta.</li>
     </ul>
     <h3>Cómo tirar</h3>
@@ -928,7 +928,7 @@ body.fast *{animation-duration:.05s!important;animation-delay:0s!important;trans
       <li class="only-pc cam-only">Con la cámara: cierra la mano, sacúdela y ábrela. En <b>modo sencillo</b> basta cerrarla y abrirla.</li>
       <li class="only-pc">Con el mouse: arrastra los dados y suéltalos.</li>
     </ul>
-    <p class="keys only-pc">Teclado: <b>P</b> pare · <b>S</b> siga · <b>Espacio</b> tira · <b>Enter</b> sigue · <b>R</b> ranking · <b>M</b> menú · <b>V</b> sonido · <b>F</b> pantalla completa</p>
+    <p class="keys only-pc">Teclado: <b>P</b> paro · <b>S</b> sigo · <b>Espacio</b> tira · <b>Enter</b> continúa · <b>R</b> ranking · <b>M</b> menú · <b>V</b> sonido · <b>F</b> pantalla completa</p>
   </details>
   <p class="whisper">Los dados son justos… ¿o no?</p>
   <div class="row"><button class="btn cobalt" id="bHelpClose">ENTENDIDO</button></div>
@@ -944,7 +944,7 @@ body.fast *{animation-duration:.05s!important;animation-delay:0s!important;trans
 <!-- MENU -->
 <div class="ovl" id="menu" hidden><div class="box" style="max-width:40rem">
   <div class="row" style="flex-direction:column;align-items:stretch;margin-top:0">
-    <button class="btn cobalt" id="mResume">SEGUIR</button>
+    <button class="btn cobalt" id="mResume">VOLVER</button>
     <button class="btn ghost" id="mEnd">TERMINAR PARTIDA</button>
     <button class="btn tomato" id="mAbandon">ABANDONAR</button>
   </div>
@@ -1087,8 +1087,8 @@ const Engine = (() => {
     const before = live(G, p); G.before = before;
     G.throws.push({ d: [a, b], sum, bust, meta });
     if (bust) {
-      const lost = G.pot; G.pot = 0; p.rounds[G.round - 1] = 0;
-      G.last = { type: 'bust', d: [a, b], lost, kept: p.secured, before, round: G.round };
+      const forced = mustGo(G), lost = G.pot; G.pot = 0; p.rounds[G.round - 1] = 0;
+      G.last = { type: 'bust', d: [a, b], lost, kept: p.secured, before, round: G.round, forced };
       G.phase = 'turn_over';
     } else {
       G.pot += sum; G.last = { type: 'roll', d: [a, b], sum, pot: G.pot, score: live(G, p) }; G.phase = 'await_decision';
@@ -1102,7 +1102,7 @@ const Engine = (() => {
     const p = cur(G);
     if (choice === 'siga') { G.phase = 'await_throw'; G.before = live(G, p); }
     else if (choice === 'pare') {
-      const amt = G.pot, from = p.secured; p.secured += amt; p.rounds[G.round - 1] = amt; G.pot = 0; G.last = { type: 'bank', amount: amt, from, total: p.secured, round: G.round };
+      const amt = G.pot, from = p.secured; p.secured += amt; p.rounds[G.round - 1] = amt; G.pot = 0; G.last = { type: 'bank', amount: amt, from, total: p.secured, round: G.round, throws: G.throws.length };
       G.phase = 'turn_over';
     } else throw new Error('decisión inválida');
     G.seq++; return G;
@@ -1290,8 +1290,8 @@ function plCheck() {
   const low = names.map(s => s.toLowerCase()), dup = new Set(low.filter((s, i) => s && low.indexOf(s) !== i));
   $$('#s-players .pl-in input').forEach(inp => inp.classList.toggle('dup', dup.has(inp.value.trim().toLowerCase())));
   const dupNames = [...new Set([...dup].map(d => names[low.indexOf(d)]))];
-  const dupMsg = dupNames.length ? `Hay nombres repetidos: ${dupNames.join(', ')}. Añade un apellido.` : '';
-  $('#plMsg').textContent = dupMsg || (filled < MINP ? 'Necesitamos mínimo dos jugadores' : `${filled} jugadores`);
+  const dupMsg = dupNames.length ? `Nombres repetidos: ${dupNames.join(', ')}. Agrega un apellido o inicial.` : '';
+  $('#plMsg').textContent = dupMsg || (filled < MINP ? 'Mínimo dos jugadores.' : `${filled} jugadores`);
   $('#bPlNext').disabled = filled < MINP || dup.size > 0;
   $('#bPlNext').textContent = 'Configurar partida →';
 }
@@ -2644,8 +2644,9 @@ function renderRace(g, d, anim) {
   // behind, mid-turn: no PARE yet, so the second line says why (from the turn's start, every throw)
   const shortGap = MOBILE && d.bestNames.length > 1;
   const gapLine = shortGap ? (d.diff > 0 ? `Le llevas <b>${d.diff}</b>` : d.diff === 0 ? 'Empatas con los líderes' : `Te faltan <b>${d.toPass}</b> para pasar`) : standLine(d);
+  const passWho = d.bestNames.length > 1 ? 'los líderes' : esc(tight(d.bestNames[0]));
   gap.innerHTML = `<span class="need">${st === 'leader' ? '<svg class="cr"><use href="#i-crown"/></svg>' : ''}${gapLine}</span>` +
-    (st === 'prov' ? '<span class="nop pv">Solo cuenta si dices PARE</span>' : g.phase === 'await_throw' && Engine.mustGo(g) ? `<span class="nop">${MOBILE ? 'Aún no puedes parar' : 'Hasta pasar al líder no hay PARE'}</span>` : '');
+    (st === 'prov' ? '<span class="nop pv">Solo cuenta si paras</span>' : g.phase === 'await_throw' && Engine.mustGo(g) ? `<span class="nop">${MOBILE ? 'Aún no puedes parar' : `Toca pasar a ${passWho}`}</span>` : '');
   const key = p.id + st; if (st === 'prov' && anim && HUDV.lead !== key) { gap.classList.remove('flare'); void gap.offsetWidth; gap.classList.add('flare'); SFX.provLead(); }
   HUDV.lead = key;
   if (!anim) { void r.offsetWidth; els.forEach(e => { e.style.transition = ''; }); }
@@ -2698,10 +2699,12 @@ function spotlight(on, strong, which) {
   d.classList.toggle('on', !!on); d.classList.toggle('strong', !!(on && strong)); $('#stage').classList.toggle('lit', !!on);
 }
 /* the sum, as typography, beside the dice (above them on a phone) */
+const DBL_QUIPS = ['ni modo', 'qué sal', 'de malas'];
 function showSum(values, anim, tag) {
   const r = $('#result'), bust = values.includes(1), dbl = values[0] === 1 && values[1] === 1, s = diceScreen(), W = $('#stage').clientWidth || 1;
+  const g = G(), dblQuip = DBL_QUIPS[((g && g.seq) || 0) % DBL_QUIPS.length];
   r.classList.toggle('dbl', dbl); // both dice on 1: the two red rings already say "1 + 1", the words say how bad it is
-  r.innerHTML = dbl ? '<span class="one">¡DOBLE<br class="br"> UNO!</span><span class="nm">ni modo</span>' : `<span class="ab">${values[0]} + ${values[1]}${bust ? '' : ' ='}</span>` + (bust ? '<span class="one">¡UN 1!</span>' : `<span class="s">${values[0] + values[1]}</span>`) + (tag ? `<span class="tagp">${tag}</span>` : '');
+  r.innerHTML = dbl ? `<span class="one">¡DOBLE<br class="br"> UNO!</span><span class="nm">${dblQuip}</span>` : `<span class="ab">${values[0]} + ${values[1]}${bust ? '' : ' ='}</span>` + (bust ? '<span class="one">¡UN 1!</span>' : `<span class="s">${values[0] + values[1]}</span>`) + (tag ? `<span class="tagp">${tag}</span>` : '');
   r.classList.remove('hidden');
   if (ST.portrait) { r.classList.remove('lft'); r.classList.add('above'); r.style.left = '50%'; r.style.top = `calc(${s ? Math.max(9, s.top) : 22}% - 1rem)`; }
   else {
@@ -2712,7 +2715,7 @@ function showSum(values, anim, tag) {
     const b = r.getBoundingClientRect(), sb = $('#stage').getBoundingClientRect(), m = 16;
     if (b.right > sb.right - m) r.style.left = `${r.offsetLeft - (b.right - sb.right + m)}px`; else if (b.left < sb.left + m) r.style.left = `${r.offsetLeft + (sb.left + m - b.left)}px`;
   }
-  r.classList.remove('in'); if (anim) { void r.offsetWidth; r.classList.add('in'); say(dbl ? '¡Doble uno! Ni modo' : bust ? '¡Un uno!' : `${NUM[values[0]]} más ${NUM[values[1]]}: ${NUM[values[0] + values[1]]}`); }
+  r.classList.remove('in'); if (anim) { void r.offsetWidth; r.classList.add('in'); say(dbl ? `¡Doble uno! ${dblQuip}` : bust ? '¡Un uno!' : `${NUM[values[0]]} más ${NUM[values[1]]}: ${NUM[values[0] + values[1]]}`); }
 }
 
 /* cards: a number, a name — no rules text (the rules live in ⋯ → Reglas) */
@@ -2724,7 +2727,7 @@ function showRoundCard(g) {
     const leaders = max > 0 ? all.filter(r => r.score === max) : [];
     const top = [...leaders, ...all.filter(r => !leaders.includes(r)).slice(0, Math.max(0, 3 - leaders.length))];
     const lead = r => max > 0 && r.score === max;
-    c.innerHTML = `<div class="rn">RONDA <b>${g.round}</b></div><div class="name2">FINAL</div><p class="rule">Si no vas por delante del líder, no puedes parar.<br>Si eres el último y superas al líder, ganas.<br><b>Empatar no basta.</b></p><div class="top3">${top.map(r => `<div class="${lead(r) ? 'lead' : ''}">${lead(r) ? '<svg class="crown"><use href="#i-crown"/></svg>' : ''}${esc(r.name)}<b>${r.score}</b></div>`).join('')}</div><button class="btn ghostw go" id="cardGo">EMPEZAR</button>`;
+    c.innerHTML = `<div class="rn">RONDA <b>${g.round}</b></div><div class="name2">FINAL</div><p class="rule">Detrás del líder no puedes parar.<br>Si tiras de último y lo pasas, ganas ahí mismo.<br><b>Empatar no basta.</b></p><div class="top3">${top.map(r => `<div class="${lead(r) ? 'lead' : ''}">${lead(r) ? '<svg class="crown"><use href="#i-crown"/></svg>' : ''}${esc(r.name)}<b>${r.score}</b></div>`).join('')}</div><button class="btn ghostw go" id="cardGo">EMPEZAR</button>`;
   } else c.innerHTML = `<div class="rn">RONDA <b>${g.round}</b></div>${dots(g.round, RN(g))}<button class="btn ghostw go" id="cardGo">EMPEZAR</button>`;
   c.className = 'on in ' + (r4 ? 'round r4card' : 'round'); SFX.card();
   $('#cardGo').onclick = () => act(() => Engine.beginRound(g));
@@ -2858,13 +2861,13 @@ function confetti(ms) { // round-4 palette: sun, paper, a little tomato and coba
     if (now - t0 < D(ms)) requestAnimationFrame(step); else cv.remove();
   })(t0);
 }
-/* PARE says what you keep, SIGA what you risk: "+7" on SIGA read as a gain, and it is the opposite */
+/* PARO says where you land, SIGO what you risk: "+7" on SIGO read as a gain, and it is the opposite */
 function showDecision(g, anim) {
   const el = $('#decide'), p = Engine.cur(g), keep = p.secured + g.pot;
-  el.innerHTML = `<div class="q"><span>¿PARE</span><span>O</span><span>SIGA?</span></div>
-    <div class="choices"><button class="choice pare" id="bPare"><span class="t">PARE</span><span class="d"><i>Guardas</i>${keep}</span></button><button class="choice siga" id="bSiga"><span class="t">SIGA</span><span class="d hot" style="--heat:${heat(g.pot)}"><i>Arriesgas</i>${g.pot}</span></button></div>`;
+  el.innerHTML = `<div class="q"><span>¿PARAS</span><span>O</span><span>SIGUES?</span></div>
+    <div class="choices"><button class="choice pare" id="bPare"><span class="t">PARO</span><span class="d"><i>Quedas en</i>${keep}</span></button><button class="choice siga" id="bSiga"><span class="t">SIGO</span><span class="d hot" style="--heat:${heat(g.pot)}"><i>Arriesgas</i>${g.pot}</span></button></div>`;
   el.dataset.seq = g.seq; el.classList.remove('hidden', 'in'); void el.offsetWidth;
-  if (anim) { el.classList.add('in'); setTimeout(() => SFX.sting(), D(450)); setTimeout(() => say('¿Pare o siga?'), D(900)); }
+  if (anim) { el.classList.add('in'); setTimeout(() => SFX.sting(), D(450)); setTimeout(() => say('¿Paras o sigues?'), D(900)); }
   $('#bPare').onclick = () => decide('pare'); $('#bSiga').onclick = () => decide('siga');
 }
 async function decide(choice) {
@@ -2881,6 +2884,8 @@ async function decide(choice) {
   const prevL = prevLeaders; renderGame(true);
   setTimeout(() => { if (G() !== g) return; prevLeaders = prevL; checkLeader(g); }, D(1000)); // the new-leader moment comes after the lock
 }
+const LUCK_QUIPS = ['SIN SUERTE', 'HOY NO ERA', 'MALA RACHA'];
+const BIG_BANK_QUIPS = ['BIEN JUGADO', 'BUEN INSTINTO'];
 /* outcome: one number over the table and one ghost button to move on */
 function showOutcome(g, anim) {
   if (g.last && g.last.type === 'clinch') { if (clinchSeq !== g.seq) setTimeout(() => clinchEvent(g), D(g.last.entry ? 350 : 0)); return; }
@@ -2889,9 +2894,17 @@ function showOutcome(g, anim) {
   const nextTxt = decided ? 'FINAL →' : nextP ? `${esc(nextP.toUpperCase())} →` : g.round < RN(g) ? `RONDA ${g.round + 1} →` : 'FINAL →';
   if (decided && autoSeq !== g.seq) { autoSeq = g.seq; const sq = g.seq; setTimeout(() => { if (G() === g && g.seq === sq) nextTurn(); }, D(2200)); }
   let html = '';
-  if (L.type === 'bank') html = `<div class="kick">GUARDASTE</div><div class="head"><span class="plus">+${L.amount}</span></div><div class="sub">Llevas ${L.total}</div>`;
-  else if (L.type === 'bust') {
-    html = (L.lost ? `<div class="kick">PERDISTE</div><div class="head bad">${L.lost}</div>` : '') + (L.lost || L.kept ? `<div class="sub">Te quedas con ${L.kept}</div>` : ''); // nothing lost, nothing kept: just the 1
+  if (L.type === 'bank') {
+    const kick = L.throws === 1 && L.amount <= 5 ? '¿YA?' : L.amount >= 25 ? BIG_BANK_QUIPS[(g.seq || 0) % BIG_BANK_QUIPS.length] : 'GUARDASTE';
+    html = `<div class="kick">${kick}</div><div class="head"><span class="plus">+${L.amount}</span></div><div class="sub">Llevas ${L.total}</div>`;
+  } else if (L.type === 'bust') {
+    if (L.lost) {
+      const kick = L.lost >= 24 && !L.forced ? 'POR AMBICIOSO' : 'PERDISTE';
+      html = `<div class="kick">${kick}</div><div class="head bad">−${L.lost}</div><div class="sub">Te quedas con ${L.kept}</div>`;
+    } else {
+      const kick = LUCK_QUIPS[(g.seq || 0) % LUCK_QUIPS.length];
+      html = `<div class="kick">${kick}</div><div class="sub">${L.kept ? `Te quedas con ${L.kept}` : 'Sigues en cero'}</div>`;
+    }
     if (!seen('one') || TIPSEQ.one === g.seq) { TIPSEQ.one = g.seq; markSeen('one'); html += '<div class="tip">Con un 1 pierdes lo de esta ronda. Lo guardado no se toca.</div>'; } // once per device, kept for that whole turn
   }
   html += `<button class="btn ghostw next" id="bNext">${nextTxt}</button>`;
@@ -2919,12 +2932,12 @@ function renderFinal() {
   const pod = [rows[1], rows[0], rows[2]].map(r => r ? `<div class="pod p${r.rank}"><span class="nm">${r.rank === 1 ? '<svg class="crown" style="width:3rem;height:2.2rem"><use href="#i-crown"/></svg> ' : ''}${esc(r.name)}</span><span class="sc">${r.score}</span><div class="st">${r.rank}º</div></div>` : '').join('');
   const noScores = rows.every(r => !r.score);
   const tops = rows.filter(r => r.rank === 1), tie = !noScores && tops.length > 1 ? `<p class="tie">¡Empate! Ganan ${esc(joinNames(tops.map(r => r.name)))}</p>` : '';
-  const early = APP.endedEarly && APP.endedEarly[g.group] ? '<p class="early">Partida terminada antes de tiempo. El pozo en juego no cuenta.</p>' : '';
-  const empty = noScores ? '<p class="tie">Todavía no hay puntajes.</p>' : `<div class="podium">${pod}</div>
+  const early = APP.endedEarly && APP.endedEarly[g.group] ? '<p class="early">Partida terminada antes de tiempo. Lo que tenías en juego ya no cuenta.</p>' : '';
+  const empty = noScores ? '<p class="tie">Nadie sumó nada.</p>' : `<div class="podium">${pod}</div>
     <div class="fl">${rows.slice(3).map(r => `<div class="r"><span class="p">${r.rank}º</span><span class="n">${esc(r.name)}</span><span class="sc">${r.score}</span></div>`).join('')}</div>`;
   $('#finBox').innerHTML = `<div class="sig land" style="font-size:2.4rem"><span class="b p">PARE</span><span class="o">O</span><span class="b s">SIGA</span></div>${early}${tie}${empty}
     <div class="row" style="display:flex;gap:1.2rem;margin-top:1rem;flex-wrap:wrap;justify-content:center">
-      <button class="btn cobalt" id="bAgain" style="font-size:2rem">OTRA VEZ</button>
+      <button class="btn cobalt" id="bAgain" style="font-size:2rem">REVANCHA</button>
       <button class="btn ghost" id="bFinGroups">← JUGADORES</button></div>`;
   // names break between words only: while the longest word overflows its pedestal, the name gets smaller («Guadalupe», never «Guadalu / pe»)
   $$('#finBox .pod .nm').forEach(el => { let fs = parseFloat(getComputedStyle(el).fontSize); for (let k = 0; k < 30 && el.scrollWidth > el.clientWidth + 1; k++) el.style.fontSize = (fs *= 0.94) + 'px'; });
@@ -2941,7 +2954,7 @@ const openMenu = () => { $('#menu').hidden = false; };
 $('#bMenu').onclick = openMenu;
 $('#mResume').onclick = () => { $('#menu').hidden = true; };
 $('#mEnd').onclick = () => {
-  const g = G(); if (!g || !confirm('¿Terminar la partida y ver los resultados? El pozo en juego no cuenta.')) return;
+  const g = G(); if (!g || !confirm('¿Terminar ahora y ver el podio? Los puntos en juego no cuentan.')) return;
   $('#menu').hidden = true; g.pot = 0; g.phase = 'game_over'; APP.skipFanfare = true; save(); finishGroup(true);
 };
 $('#mAbandon').onclick = () => { if (!confirm('¿Abandonar la partida? No se guardan resultados.')) return; $('#menu').hidden = true; APP.game = null; save(); show('players'); };
